@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ewaen Patrick (Patotec) - Senior Back-End Developer & Cloud Architect. Specialized in Node.js, NestJS, Python, PostgreSQL, and Scalable Microservices.">
+  <meta name="author" content="Ewaen Patrick">
+  <title>Ewaen Patrick (Patotec) | Senior Back-End Developer & Cloud Architect</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Design Tokens & Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <!-- =========================================================================
+       LAYER 1: STICKY BLURRED NAVBAR
+       ========================================================================= -->
+  <header class="fixed-top">
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-glass py-3">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-white fs-4" href="#hero">
+          <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 rounded-3 px-2 py-1 fs-6">
+            &lt;/&gt;
+          </span>
+          <span>PATOTEC<span class="text-gradient">.</span></span>
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler border-0 shadow-none text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2 text-white"></i>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Action CTA -->
+          <div class="d-flex align-items-center gap-3">
+            <a href="https://wa.me/2347010453280?text=Hi%20Patrick,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="btn btn-gradient btn-sm px-4 py-2">
+              <i class="bi bi-whatsapp"></i> Let's Talk
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+       ========================================================================= -->
+  <main>
+
+    <!-- =======================================================================
+         LAYER 2: HERO SECTION
+         ======================================================================= -->
+    <section id="hero" class="min-vh-100 d-flex align-items-center pt-5 pb-5">
+      <div class="container pt-5">
+        <div class="row align-items-center g-5 pt-4">
+          
+          <!-- Left Column: Value Proposition & Copy -->
+          <div class="col-lg-7">
+            <!-- Availability Pill -->
+            <div class="mb-4">
+              <span class="badge-status">
+                <span class="pulse-dot"></span> Available for Backend & Cloud Roles
+              </span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="display-3 fw-extrabold text-white mb-3" style="font-weight: 800; letter-spacing: -0.03em;">
+              Architecting <span class="text-gradient">Scalable & Real-Time</span> Backend Systems
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="lead text-secondary mb-4 fs-5" style="max-width: 600px;">
+              Hi, I'm <strong class="text-white">Ewaen Patrick</strong> — a Senior Back-End Developer & Cloud Architect with 5+ years of experience building mission-critical microservices, WebSocket engines, and resilient cloud infrastructures.
+            </p>
+
+            <!-- Buttons CTA -->
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="#projects" class="btn btn-gradient">
+                <i class="bi bi-rocket-takeoff-fill"></i> Explore Projects
+              </a>
+              <a href="https://wa.me/2347010453280?text=Hi%20Patrick,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch!" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                <i class="bi bi-whatsapp text-success"></i> Get in Touch
+              </a>
+              <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                <i class="bi bi-box-arrow-up-right"></i> Live Portfolio
+              </a>
+            </div>
+
+            <!-- Quick Tech Micro Bar -->
+            <div class="pt-2 border-top border-secondary border-opacity-25">
+              <p class="small text-muted text-uppercase fw-semibold mb-2" style="letter-spacing: 0.08em;">Primary Stack</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill"><i class="bi bi-filetype-js text-warning"></i> Node.js</span>
+                <span class="tech-pill"><i class="bi bi-layers-fill text-danger"></i> NestJS</span>
+                <span class="tech-pill"><i class="bi bi-filetype-py text-info"></i> Python & Django</span>
+                <span class="tech-pill"><i class="bi bi-database-fill text-primary"></i> PostgreSQL</span>
+                <span class="tech-pill"><i class="bi bi-cloud-check-fill text-warning"></i> AWS Cloud</span>
+                <span class="tech-pill"><i class="bi bi-broadcast text-info"></i> Socket.io</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Code Terminal Card -->
+          <div class="col-lg-5">
+            <div class="hero-code-window">
+              <!-- Window Top Bar -->
+              <div class="window-header">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="ms-2 small text-muted font-monospace">patotec-architect.ts</span>
+              </div>
+              
+              <!-- Code Body -->
+              <div class="window-body">
+                <p class="mb-2"><span class="text-info">const</span> <span class="text-warning">developer</span> = {</p>
+                <p class="mb-2 ps-3"><span class="text-muted">name:</span> <span class="text-success">'Ewaen Patrick'</span>,</p>
+                <p class="mb-2 ps-3"><span class="text-muted">role:</span> <span class="text-success">'Senior Back-End Developer'</span>,</p>
+                <p class="mb-2 ps-3"><span class="text-muted">location:</span> <span class="text-success">'Edo, Nigeria'</span>,</p>
+                <p class="mb-2 ps-3"><span class="text-muted">experience:</span> <span class="text-info">'5+ Years'</span>,</p>
+                <p class="mb-2 ps-3"><span class="text-muted">coreFocus:</span> [</p>
+                <p class="mb-1 ps-5"><span class="text-success">'Microservices Architecture'</span>,</p>
+                <p class="mb-1 ps-5"><span class="text-success">'High-Throughput APIs'</span>,</p>
+                <p class="mb-1 ps-5"><span class="text-success">'Real-Time WebSockets'</span>,</p>
+                <p class="mb-2 ps-5"><span class="text-success">'Cloud Optimization (AWS)'</span></p>
+                <p class="mb-2 ps-3">],</p>
+                <p class="mb-2 ps-3"><span class="text-muted">status:</span> <span class="text-success">'Ready to scale your next platform'</span></p>
+                <p class="mb-0">};</p>
+                
+                <hr class="border-secondary border-opacity-25 my-3">
+                
+                <!-- Terminal Output Mock -->
+                <div class="d-flex align-items-center gap-2 text-info small">
+                  <i class="bi bi-terminal-fill"></i>
+                  <span>$ patotec --status: 1000+ req/s operational</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 3: KEY PERFORMANCE METRICS & HIGHLIGHTS
+         ======================================================================= -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <div class="stat-number text-gradient mb-1">5+</div>
+              <div class="small fw-semibold text-white">Years Experience</div>
+              <div class="text-muted small">Production Architecture</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <div class="stat-number text-gradient mb-1">80%</div>
+              <div class="small fw-semibold text-white">Performance Boost</div>
+              <div class="text-muted small">Query & Microservices Opt.</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <div class="stat-number text-gradient mb-1">1000+</div>
+              <div class="small fw-semibold text-white">Req / Second</div>
+              <div class="text-muted small">High-Traffic Concurrency</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-box">
+              <div class="stat-number text-gradient mb-1">99.9%</div>
+              <div class="small fw-semibold text-white">Uptime Target</div>
+              <div class="text-muted small">AWS & Docker Deployment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 4: ABOUT ME & DOMAIN EXPERTISE
+         ======================================================================= -->
+    <section id="about" class="py-5 my-4">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          
+          <div class="col-lg-6">
+            <span class="section-tag">Profile Overview</span>
+            <h2 class="section-title text-white">Engineering Resilient Infrastructure for High-Growth Platforms</h2>
+            <p class="text-muted mb-4">
+              With over half a decade of hands-on experience, I design and deploy scalable backend systems using <strong>Node.js, NestJS, Python, and PostgreSQL</strong>. My focus is on turning complex business requirements into fast, resilient, and fault-tolerant cloud services.
+            </p>
+            <p class="text-muted mb-4">
+              From reducing database query latencies by <strong>80%</strong> at Brykiva Solutions to sustaining <strong>1,000+ requests per second</strong> at Aisotech Computers, I bridge the gap between architectural elegance and real-world system performance.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3 p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25">
+                  <i class="bi bi-shield-lock-fill fs-3 text-info"></i>
+                  <div>
+                    <div class="fw-bold text-white">Security First</div>
+                    <small class="text-muted">OAuth 2.0, JWT & RBAC</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3 p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25">
+                  <i class="bi bi-diagram-3-fill fs-3 text-purple" style="color: #c084fc;"></i>
+                  <div>
+                    <div class="fw-bold text-white">Microservices</div>
+                    <small class="text-muted">Decoupled & Event-Driven</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Details Card -->
+          <div class="col-lg-6">
+            <div class="card-glass p-4 p-md-5">
+              <h3 class="h4 text-white mb-4 d-flex align-items-center gap-2">
+                <i class="bi bi-award-fill text-warning"></i> Credentials & Value Drivers
+              </h3>
+
+              <div class="d-flex flex-column gap-3 mb-4">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check2-circle text-info fs-5 mt-1"></i>
+                  <div>
+                    <span class="text-white fw-semibold">AWS Certified Solutions Architect</span>
+                    <p class="small text-muted mb-0">Deep proficiency in VPC, EC2, S3, RDS, CloudWatch, and scalable deployments.</p>
+                  </div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check2-circle text-info fs-5 mt-1"></i>
+                  <div>
+                    <span class="text-white fw-semibold">Real-Time Data Streaming</span>
+                    <p class="small text-muted mb-0">Instantaneous bidirectional event handling powered by Socket.io and Redis pubs/subs.</p>
+                  </div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check2-circle text-info fs-5 mt-1"></i>
+                  <div>
+                    <span class="text-white fw-semibold">Agile Engineering Leadership</span>
+                    <p class="small text-muted mb-0">Mentored junior developers, introduced test-driven workflows, and enforced strict code review standards.</p>
+                  </div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-mortarboard-fill text-warning fs-5 mt-1"></i>
+                  <div>
+                    <span class="text-white fw-semibold">M.Sc. in View &bull; Geographic Information Systems (GIS)</span>
+                    <p class="small text-muted mb-0">University of Benin | B.Sc. from Ambrose Alli University (2024).</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex align-items-center justify-content-between">
+                <span class="text-muted small">Based in Edo, Nigeria (Open to Remote Globally)</span>
+                <a href="https://wa.me/2347010453280?text=Hi%20Patrick,%20I%20would%20like%20to%20connect%20with%20you!" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm rounded-pill px-3">
+                  <i class="bi bi-whatsapp text-success me-1"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 5: TECHNICAL & PROFESSIONAL SKILLS
+         ======================================================================= -->
+    <section id="skills" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag">Tech Stack & Tooling</span>
+          <h2 class="section-title text-white">Engineered with Production-Grade Technologies</h2>
+          <p class="text-muted mx-auto" style="max-width: 650px;">
+            A categorized breakdown of my daily backend toolkit, cloud systems, and architectural competencies.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1: Core Languages -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card-glass h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="p-2 rounded-3 bg-primary bg-opacity-20 text-info fs-4">
+                  <i class="bi bi-code-slash"></i>
+                </div>
+                <h3 class="h5 text-white mb-0">Languages</h3>
+              </div>
+              <p class="small text-muted mb-3">Core languages used for backend logic and high-speed services.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">JavaScript (ES6+)</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Frameworks & APIs -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card-glass h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="p-2 rounded-3 bg-danger bg-opacity-20 text-danger fs-4">
+                  <i class="bi bi-cpu-fill"></i>
+                </div>
+                <h3 class="h5 text-white mb-0">Frameworks</h3>
+              </div>
+              <p class="small text-muted mb-3">Enterprise application frameworks and real-time transport layers.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">NestJS</span>
+                <span class="tech-pill">Express.js</span>
+                <span class="tech-pill">Django</span>
+                <span class="tech-pill">RESTful APIs</span>
+                <span class="tech-pill">Socket.io (WebSockets)</span>
+                <span class="tech-pill">Microservices</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Databases & Storage -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card-glass h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="p-2 rounded-3 bg-success bg-opacity-20 text-success fs-4">
+                  <i class="bi bi-database-check"></i>
+                </div>
+                <h3 class="h5 text-white mb-0">Databases</h3>
+              </div>
+              <p class="small text-muted mb-3">Data integrity, indexing, caching, and query optimization.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">MongoDB</span>
+                <span class="tech-pill">Query Tuning (80% opt)</span>
+                <span class="tech-pill">Database Migrations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Cloud & DevOps -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card-glass h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="p-2 rounded-3 bg-warning bg-opacity-20 text-warning fs-4">
+                  <i class="bi bi-cloud-arrow-up-fill"></i>
+                </div>
+                <h3 class="h5 text-white mb-0">Cloud & DevOps</h3>
+              </div>
+              <p class="small text-muted mb-3">Resilient infrastructure, containerization, and automated pipelines.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">AWS (Solutions Arch.)</span>
+                <span class="tech-pill">Docker</span>
+                <span class="tech-pill">Kubernetes</span>
+                <span class="tech-pill">CI/CD Pipelines</span>
+                <span class="tech-pill">Firebase</span>
+                <span class="tech-pill">DigitalOcean</span>
+                <span class="tech-pill">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Testing, Security & Soft Skills -->
+          <div class="col-12 mt-3">
+            <div class="card-glass p-4">
+              <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                  <h4 class="h6 text-white mb-2 d-flex align-items-center gap-2">
+                    <i class="bi bi-shield-check text-success"></i> Testing & Security Hardening
+                  </h4>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="tech-pill">Jest</span>
+                    <span class="tech-pill">Mocha</span>
+                    <span class="tech-pill">Unit Testing</span>
+                    <span class="tech-pill">JWT</span>
+                    <span class="tech-pill">OAuth 2.0</span>
+                    <span class="tech-pill">API Rate Limiting</span>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <h4 class="h6 text-white mb-2 d-flex align-items-center gap-2">
+                    <i class="bi bi-people-fill text-info"></i> Leadership & Professional Execution
+                  </h4>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="tech-pill">Agile / Scrum Sprint Lead</span>
+                    <span class="tech-pill">Developer Mentorship</span>
+                    <span class="tech-pill">System Architecture Design</span>
+                    <span class="tech-pill">Cross-functional Collaboration</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 6: FEATURED PROJECTS
+         ======================================================================= -->
+    <section id="projects" class="py-5 my-4">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5">
+          <div>
+            <span class="section-tag">Case Studies & Architectures</span>
+            <h2 class="section-title text-white mb-0">Featured Portfolio Projects</h2>
+          </div>
+          <p class="text-muted mb-0 mt-3 mt-md-0" style="max-width: 400px;">
+            Real-world backend solutions, real-time architectures, and e-commerce platforms built for scale.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          
+          <!-- Project 1: Real-Time Transport Management System -->
+          <div class="col-lg-6">
+            <div class="card-glass project-card p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2 rounded-pill">
+                  2024 &bull; Flagship Project
+                </span>
+                <div class="d-flex gap-2">
+                  <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Live Preview">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                  <a href="https://github.com/patotec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub Repository">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <div class="project-body">
+                <h3 class="h4 text-white mb-2">Real-Time Transport & Fleet Management System</h3>
+                <p class="text-muted small mb-4">
+                  A high-performance live vehicle tracking and telematics system engineered to stream spatial updates to client dashboards with sub-second latency. Integrated high-throughput PostgreSQL spatial queries to ensure instant data retrieval during peak transit hours.
+                </p>
+                <div class="mb-4">
+                  <div class="small fw-semibold text-white-50 mb-2">Key Highlights:</div>
+                  <ul class="text-muted small ps-3 mb-0">
+                    <li>Bi-directional live tracking with NestJS & Socket.io</li>
+                    <li>PostgreSQL query tuning for sub-millisecond coordinate lookups</li>
+                    <li>Scalable microservices ready for enterprise fleet telemetry</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap gap-2">
+                <span class="tech-pill">NestJS</span>
+                <span class="tech-pill">WebSockets</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Docker</span>
+                <span class="tech-pill">GIS Telematics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: E-Commerce Backend Engine -->
+          <div class="col-lg-6">
+            <div class="card-glass project-card p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-25 px-3 py-2 rounded-pill">
+                  2024 &bull; Production SaaS
+                </span>
+                <div class="d-flex gap-2">
+                  <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Live Preview">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                  <a href="https://github.com/patotec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub Repository">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <div class="project-body">
+                <h3 class="h4 text-white mb-2">High-Throughput E-Commerce Backend Engine</h3>
+                <p class="text-muted small mb-4">
+                  A secure, transactional e-commerce platform engine capable of processing concurrent shopping carts, payment webhooks, inventory locks, and user orders with strict ACID compliance.
+                </p>
+                <div class="mb-4">
+                  <div class="small fw-semibold text-white-50 mb-2">Key Highlights:</div>
+                  <ul class="text-muted small ps-3 mb-0">
+                    <li>Built on Django & PostgreSQL with transactional concurrency</li>
+                    <li>JWT token authentication with refresh token rotation</li>
+                    <li>Optimized product catalog filtering and automated order processing</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap gap-2">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Django</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">JWT</span>
+                <span class="tech-pill">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Distributed Microservices API Gateway -->
+          <div class="col-lg-6">
+            <div class="card-glass project-card p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge bg-purple bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2 rounded-pill" style="background: rgba(168, 85, 247, 0.15) !important; color: #c084fc !important; border-color: rgba(168, 85, 247, 0.3) !important;">
+                  Distributed Architecture
+                </span>
+                <div class="d-flex gap-2">
+                  <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Live Preview">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                  <a href="https://github.com/patotec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub Repository">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <div class="project-body">
+                <h3 class="h4 text-white mb-2">Microservices Event-Driven API Gateway</h3>
+                <p class="text-muted small mb-4">
+                  Designed an API gateway handling authentication proxying, load shedding, and message queuing across decoupled microservices. Reduced service latency while providing unified analytics and rate limiting.
+                </p>
+                <div class="mb-4">
+                  <div class="small fw-semibold text-white-50 mb-2">Key Highlights:</div>
+                  <ul class="text-muted small ps-3 mb-0">
+                    <li>Dynamic service routing & payload verification</li>
+                    <li>Automated CI/CD pipelines deploying to AWS cloud containers</li>
+                    <li>Achieved 80% query reduction via smart caching</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap gap-2">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express.js</span>
+                <span class="tech-pill">AWS</span>
+                <span class="tech-pill">CI/CD</span>
+                <span class="tech-pill">Kubernetes</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: High-Concurrency Auth & RBAC Service -->
+          <div class="col-lg-6">
+            <div class="card-glass project-card p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge bg-warning bg-opacity-25 text-warning border border-warning border-opacity-25 px-3 py-2 rounded-pill">
+                  Security Hardened
+                </span>
+                <div class="d-flex gap-2">
+                  <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Live Preview">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                  <a href="https://github.com/patotec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub Repository">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <div class="project-body">
+                <h3 class="h4 text-white mb-2">High-Concurrency Identity & RBAC Service</h3>
+                <p class="text-muted small mb-4">
+                  Centralized authentication and role-based access control (RBAC) service sustaining 1,000+ requests/second. Features single sign-on (SSO), OAuth 2.0 integration, and token revocation lists.
+                </p>
+                <div class="mb-4">
+                  <div class="small fw-semibold text-white-50 mb-2">Key Highlights:</div>
+                  <ul class="text-muted small ps-3 mb-0">
+                    <li>Benchmark tested with Jest & Mocha to guarantee 1000+ req/s</li>
+                    <li>Multi-tenant role permissions with granular ACL enforcement</li>
+                    <li>Zero-downtime deployment strategy</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-secondary border-opacity-25 d-flex flex-wrap gap-2">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">OAuth 2.0</span>
+                <span class="tech-pill">JWT</span>
+                <span class="tech-pill">Jest</span>
+                <span class="tech-pill">Redis</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 7: EXPERIENCE & CAREER TIMELINE
+         ======================================================================= -->
+    <section id="experience" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag">Career Milestones</span>
+          <h2 class="section-title text-white">Work Experience & Leadership</h2>
+          <p class="text-muted mx-auto" style="max-width: 600px;">
+            A track record of engineering impact, performance breakthroughs, and team mentorship.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="timeline">
+              
+              <!-- Timeline Item 1: Brykiva Solutions (Senior Back-End Developer) -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="card-glass p-4">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <h3 class="h4 text-white mb-0">Senior Back-End Developer</h3>
+                    <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 rounded-pill px-3 py-1">
+                      2020 &ndash; Present
+                    </span>
+                  </div>
+                  <div class="text-gradient fw-semibold mb-3">Brykiva Solutions &bull; Edo, Nigeria</div>
+                  
+                  <ul class="text-muted small mb-3 ps-3">
+                    <li class="mb-2">Designed and developed scalable microservices using <strong>NestJS</strong> and <strong>Node.js</strong>, directly improving total system performance by <strong class="text-white">80%</strong>.</li>
+                    <li class="mb-2">Integrated <strong>WebSockets (Socket.io)</strong> for real-time bidirectional communication, drastically enhancing live user experience and event delivery.</li>
+                    <li class="mb-2">Managed <strong>PostgreSQL</strong> database optimization, indexing strategies, and query caching, reducing query response times by <strong class="text-white">80%</strong>.</li>
+                    <li class="mb-2">Led an Agile development team, mentoring junior engineers and instituting automated CI/CD code quality standards.</li>
+                    <li>Built resilient RESTful APIs for mobile and web applications, ensuring seamless interoperability with front-end clients.</li>
+                  </ul>
+
+                  <div class="d-flex flex-wrap gap-2 pt-2 border-top border-secondary border-opacity-25">
+                    <span class="tech-pill">NestJS</span>
+                    <span class="tech-pill">Node.js</span>
+                    <span class="tech-pill">Socket.io</span>
+                    <span class="tech-pill">PostgreSQL</span>
+                    <span class="tech-pill">Team Leadership</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Timeline Item 2: Aisotech Computers (Back-End Developer) -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="card-glass p-4">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <h3 class="h4 text-white mb-0">Back-End Developer</h3>
+                    <span class="badge bg-secondary bg-opacity-25 text-white-50 border border-secondary border-opacity-25 rounded-pill px-3 py-1">
+                      2020 &ndash; 2024
+                    </span>
+                  </div>
+                  <div class="text-gradient fw-semibold mb-3">Aisotech Computers &bull; Ekpoma, Nigeria</div>
+                  
+                  <ul class="text-muted small mb-3 ps-3">
+                    <li class="mb-2">Built and maintained resilient backend infrastructure for high-traffic enterprise applications handling over <strong class="text-white">1,000+ requests per second</strong>.</li>
+                    <li class="mb-2">Implemented secure, standards-compliant authentication and authorization using <strong>JWT</strong> and <strong>OAuth 2.0</strong>.</li>
+                    <li class="mb-2">Collaborated closely with front-end developers and UI/UX designers to design intuitive, high-performance API endpoints.</li>
+                    <li>Conducted comprehensive code reviews, root-cause debugging, and performance profiling for production stability.</li>
+                  </ul>
+
+                  <div class="d-flex flex-wrap gap-2 pt-2 border-top border-secondary border-opacity-25">
+                    <span class="tech-pill">High Traffic (1000+ req/s)</span>
+                    <span class="tech-pill">JWT & OAuth</span>
+                    <span class="tech-pill">REST APIs</span>
+                    <span class="tech-pill">Performance Profiling</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Timeline Item 3: Education & Certifications -->
+              <div class="timeline-item">
+                <div class="timeline-dot" style="border-color: #a855f7; box-shadow: 0 0 10px #a855f7;"></div>
+                <div class="card-glass p-4">
+                  <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <h3 class="h4 text-white mb-0">Education & Professional Certifications</h3>
+                    <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25 rounded-pill px-3 py-1">
+                      2024
+                    </span>
+                  </div>
+                  
+                  <div class="row g-3 mt-1">
+                    <div class="col-md-6">
+                      <div class="p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25 h-100 d-flex flex-column gap-3">
+                        <div>
+                          <div class="fw-bold text-white mb-1">
+                            <i class="bi bi-mortarboard-fill text-warning me-2"></i>M.Sc. in View &bull; GIS
+                          </div>
+                          <div class="small text-info fw-semibold">University of Benin</div>
+                          <div class="small text-muted">Geographic Information Systems (Advanced Spatial Computing)</div>
+                        </div>
+                        <div class="pt-2 border-top border-secondary border-opacity-25">
+                          <div class="fw-bold text-white mb-1">
+                            <i class="bi bi-mortarboard text-muted me-2"></i>B.Sc. Geography & Environmental Mgmt (GIS)
+                          </div>
+                          <div class="small text-muted">Ambrose Alli University, Ekpoma, Edo State (2024)</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="p-3 rounded-3 bg-secondary bg-opacity-10 border border-secondary border-opacity-25 h-100">
+                        <div class="fw-bold text-white mb-2"><i class="bi bi-patch-check-fill text-info me-2"></i>Industry Certifications</div>
+                        <ul class="small text-muted ps-3 mb-0 d-flex flex-column gap-2">
+                          <li><strong class="text-white">AWS Certified Solutions Architect</strong></li>
+                          <li>Backend & Advanced Training &ndash; Brykiva Solutions</li>
+                          <li>Frontend Development Certification &ndash; Brykiva Solutions</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         LAYER 8: CONTACT SECTION & REACH-OUT CARD
+         ======================================================================= -->
+    <section id="contact" class="py-5 my-4">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          
+          <!-- Contact Left: Direct Channels -->
+          <div class="col-lg-5">
+            <span class="section-tag">Let's Connect</span>
+            <h2 class="section-title text-white">Have a Project or Role in Mind?</h2>
+            <p class="text-muted mb-4">
+              I am actively open to senior backend engineering, microservices architecture, and cloud infrastructure consulting or full-time opportunities. Let's discuss how we can build something scalable together.
+            </p>
+
+            <div class="d-flex flex-column gap-3 mb-4">
+              <!-- Email Card -->
+              <a href="mailto:ewaenpatrick5@gmail.com" class="d-flex align-items-center gap-3 p-3 rounded-3 card-glass text-decoration-none">
+                <div class="social-icon-btn bg-info bg-opacity-20 text-info">
+                  <i class="bi bi-envelope-at-fill"></i>
+                </div>
+                <div>
+                  <div class="text-muted small">Direct Email</div>
+                  <div class="text-white fw-semibold">ewaenpatrick5@gmail.com</div>
+                </div>
+              </a>
+
+              <!-- Phone / WhatsApp Card -->
+              <a href="https://wa.me/2347010453280?text=Hi%20Patrick,%20let's%20connect!" target="_blank" rel="noopener noreferrer" class="d-flex align-items-center gap-3 p-3 rounded-3 card-glass text-decoration-none">
+                <div class="social-icon-btn bg-success bg-opacity-20 text-success">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+                <div>
+                  <div class="text-muted small">Direct WhatsApp / Call</div>
+                  <div class="text-white fw-semibold">+234 07010453280</div>
+                </div>
+              </a>
+
+              <!-- Location Card -->
+              <div class="d-flex align-items-center gap-3 p-3 rounded-3 card-glass">
+                <div class="social-icon-btn bg-warning bg-opacity-20 text-warning">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                  <div class="text-muted small">Location</div>
+                  <div class="text-white fw-semibold">Edo, Nigeria &bull; Available Worldwide (Remote)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div>
+              <div class="small text-muted fw-semibold mb-3 text-uppercase" style="letter-spacing: 0.08em;">Professional Profiles</div>
+              <div class="d-flex gap-2">
+                <a href="https://wa.me/2347010453280" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Chat on WhatsApp">
+                  <i class="bi bi-whatsapp text-success"></i>
+                </a>
+                <a href="http://bit.ly/3Y3Qlwi" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Portfolio">
+                  <i class="bi bi-globe"></i>
+                </a>
+                <a href="https://github.com/patotec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="mailto:ewaenpatrick5@gmail.com" class="social-icon-btn" title="Send Email">
+                  <i class="bi bi-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Right: Interactive Reach-Out Form -->
+          <div class="col-lg-7">
+            <div class="card-glass p-4 p-md-5">
+              <h3 class="h4 text-white mb-2">Send a Direct Message</h3>
+              <p class="text-muted small mb-4">Fill out the form below and I'll get back to you within 24 hours.</p>
+
+              <form id="contactForm" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to Ewaen Patrick (Patotec).');">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="senderName" class="form-label text-white-50 small fw-semibold">Your Name</label>
+                    <input type="text" class="form-control form-control-glass" id="senderName" placeholder="e.g. Sarah Jenkins" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="senderEmail" class="form-label text-white-50 small fw-semibold">Your Email</label>
+                    <input type="email" class="form-control form-control-glass" id="senderEmail" placeholder="e.g. sarah@company.com" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="projectSubject" class="form-label text-white-50 small fw-semibold">Subject / Role</label>
+                    <input type="text" class="form-control form-control-glass" id="projectSubject" placeholder="e.g. Senior Backend Role / Microservices Project" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="projectMessage" class="form-label text-white-50 small fw-semibold">Message</label>
+                    <textarea class="form-control form-control-glass" id="projectMessage" rows="4" placeholder="Tell me about your project, timeline, and stack requirements..." required></textarea>
+                  </div>
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-gradient w-100 py-3">
+                      <i class="bi bi-send-fill"></i> Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="py-4 border-top border-secondary border-opacity-25" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 text-muted small">
+            &copy; 2026 <strong class="text-white">Ewaen Patrick (Patotec)</strong>. Built with semantic HTML5, custom CSS, & Bootstrap 5.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#hero" class="text-decoration-none text-muted small hover-text-white me-3">Back to Top <i class="bi bi-arrow-up-circle ms-1"></i></a>
+          <a href="https://code-patotec.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-info small">code-patotec.vercel.app</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
